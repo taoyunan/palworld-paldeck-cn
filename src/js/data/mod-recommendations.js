@@ -3,11 +3,23 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-11-28T09:31:02.885Z",
-  "count": 2
+  "updatedAt": "2026-11-28T17:50:58.672Z",
+  "count": 3
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 261898,
+    "title": "【转载】碧蓝航线加贺角色替换",
+    "description": "将《碧蓝航线》角色加贺带入《幻兽帕鲁》，让玩家能够以加贺的形象进行游戏。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202611/MODdbff95445e4de29de3bfcbefc708f8c2.png@webp",
+    "category": "角色",
+    "original": 4,
+    "createdAt": "2026-11-28T10:47:38.711Z",
+    "downloads": 0,
+    "views": 5,
+    "favorites": 0
+  },
   {
     "id": 261833,
     "title": "【转载】米砂角色替换",
@@ -16,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 558,
-    "views": 1726,
-    "favorites": 310
+    "downloads": 805,
+    "views": 2466,
+    "favorites": 446
   },
   {
     "id": 261085,
@@ -28,8 +40,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-11-12T13:29:11.717Z",
-    "downloads": 5049,
-    "views": 14914,
-    "favorites": 2696
+    "downloads": 5096,
+    "views": 15043,
+    "favorites": 2710
   }
 ];
