@@ -3,11 +3,23 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-11-30T02:16:14.180Z",
-  "count": 3
+  "updatedAt": "2026-11-30T11:56:49.404Z",
+  "count": 4
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 262006,
+    "title": "【转载】凯丝贝尔角色替换",
+    "description": "将《幻兽帕鲁》的玩家角色替换为《蓝色星原：旅谣》角色。Nexus 标题标注为凯丝贝尔，但作者正文写作米莎，两处角色名称并不一致。作者要求不要与其其他角色 MOD 混用，每次只安装一个，否则可能无法生效。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202611/MOD675aa610e4b3953202b3ba7178f2cdeb.png@webp",
+    "category": "角色",
+    "original": 4,
+    "createdAt": "2026-11-29T11:30:39.172Z",
+    "downloads": 130,
+    "views": 454,
+    "favorites": 79
+  },
   {
     "id": 261898,
     "title": "【转载】碧蓝航线加贺角色替换",
@@ -16,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 833,
-    "views": 2499,
-    "favorites": 502
+    "downloads": 1131,
+    "views": 3458,
+    "favorites": 729
   },
   {
     "id": 261833,
@@ -28,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 1530,
-    "views": 4302,
-    "favorites": 821
+    "downloads": 1870,
+    "views": 5366,
+    "favorites": 1026
   },
   {
     "id": 261085,
@@ -40,8 +52,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-11-12T13:29:11.717Z",
-    "downloads": 5220,
-    "views": 15403,
-    "favorites": 2768
+    "downloads": 5267,
+    "views": 15611,
+    "favorites": 2795
   }
 ];
