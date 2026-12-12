@@ -3,11 +3,23 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-11T09:34:41.100Z",
-  "count": 3
+  "updatedAt": "2026-12-12T02:56:34.296Z",
+  "count": 4
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 262623,
+    "title": "【转载】虚幻引擎脚本系统专用稳定版",
+    "description": "面向《幻兽帕鲁》的 UE4SS 4.0.0 专用稳定版，用于适配游戏 0.4.1.5 引入的引擎修改。此版本仅额外包含 MemberVariableLayout.ini，其他 UE4SS 内容未作改动，并与 GitHub 发行版保持版本同步。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MODf7b543416b619e4e8ba58aff9fa18dbe.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-10T17:05:58.948Z",
+    "downloads": 255,
+    "views": 668,
+    "favorites": 136
+  },
   {
     "id": 262006,
     "title": "【转载】凯丝贝尔角色替换",
@@ -16,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 3524,
-    "views": 10360,
-    "favorites": 1964
+    "downloads": 3683,
+    "views": 10773,
+    "favorites": 2044
   },
   {
     "id": 261898,
@@ -28,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 4174,
-    "views": 11856,
-    "favorites": 2429
+    "downloads": 4294,
+    "views": 12258,
+    "favorites": 2494
   },
   {
     "id": 261833,
@@ -40,8 +52,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 4598,
-    "views": 13012,
-    "favorites": 2453
+    "downloads": 4738,
+    "views": 13399,
+    "favorites": 2524
   }
 ];
