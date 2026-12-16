@@ -3,7 +3,7 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-16T03:16:16.648Z",
+  "updatedAt": "2026-12-16T14:39:38.951Z",
   "count": 4
 };
 
@@ -16,9 +16,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 1949,
-    "views": 5707,
-    "favorites": 1121
+    "downloads": 2133,
+    "views": 6157,
+    "favorites": 1226
   },
   {
     "id": 262006,
@@ -28,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4275,
-    "views": 12472,
-    "favorites": 2356
+    "downloads": 4324,
+    "views": 12606,
+    "favorites": 2387
   },
   {
     "id": 261898,
@@ -40,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 4768,
-    "views": 13653,
-    "favorites": 2751
+    "downloads": 4819,
+    "views": 13753,
+    "favorites": 2780
   },
   {
     "id": 261833,
@@ -52,8 +52,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 5195,
-    "views": 14542,
-    "favorites": 2726
+    "downloads": 5239,
+    "views": 14701,
+    "favorites": 2751
   }
 ];
