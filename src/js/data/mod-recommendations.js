@@ -3,11 +3,35 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-17T15:34:29.016Z",
-  "count": 4
+  "updatedAt": "2026-12-17T20:04:44.054Z",
+  "count": 6
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 262989,
+    "title": "【转载】帕鲁手术台全植入体解锁",
+    "description": "解锁帕鲁手术台中的全部植入体，使其默认可购买，无需再向商人购买。各等级植入体仍需消耗金币，价格从红色等级的 10,000 G 到世界树等级的 300,000 G 不等。",
+    "image": "",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-17T09:44:44.769Z",
+    "downloads": 135,
+    "views": 375,
+    "favorites": 57
+  },
+  {
+    "id": 262928,
+    "title": "【转载】解除全部建筑放置限制",
+    "description": "解除《幻兽帕鲁》的多项建筑放置限制，支持在空中、水面及任意角度表面建造，允许建筑与基地范围重叠、靠近 Palbox 放置，并可让楼梯和墙体部分沉入地面。提供 Standalone、Cheat Table、UE4SS 及 Windows 专用服务器四种版本。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MODe0966117df07b6e6d2ffc9b795c41b35.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-17T05:15:26.004Z",
+    "downloads": 137,
+    "views": 411,
+    "favorites": 65
+  },
   {
     "id": 262623,
     "title": "【转载】虚幻引擎脚本系统专用稳定版",
@@ -16,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 2456,
-    "views": 7164,
-    "favorites": 1422
+    "downloads": 2521,
+    "views": 7315,
+    "favorites": 1452
   },
   {
     "id": 262006,
@@ -28,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4422,
-    "views": 12870,
-    "favorites": 2447
+    "downloads": 4444,
+    "views": 12919,
+    "favorites": 2463
   },
   {
     "id": 261898,
@@ -40,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 4910,
-    "views": 13990,
-    "favorites": 2820
+    "downloads": 4937,
+    "views": 14048,
+    "favorites": 2831
   },
   {
     "id": 261833,
@@ -52,8 +76,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 5331,
-    "views": 14972,
-    "favorites": 2796
+    "downloads": 5351,
+    "views": 15028,
+    "favorites": 2806
   }
 ];
