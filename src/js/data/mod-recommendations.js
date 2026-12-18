@@ -3,11 +3,23 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-18T19:54:56.034Z",
-  "count": 6
+  "updatedAt": "2026-12-18T23:12:09.014Z",
+  "count": 7
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 263068,
+    "title": "【转载】帕鲁解体传送带扩容至128格",
+    "description": "将《幻兽帕鲁》1.1 版帕鲁解体传送带的存储容量扩展至 128 格。模组基于当前 1.1 蓝图重新制作，为无需 UE4SS、PalSchema 或其他前置的独立 Pak；仅对安装后新建的传送带生效，多人联机需全员安装。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD5a5680d9a00f9d10aa5b63161810aa9a.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-17T16:30:27.753Z",
+    "downloads": 36,
+    "views": 132,
+    "favorites": 20
+  },
   {
     "id": 262989,
     "title": "【转载】帕鲁手术台全植入体解锁",
@@ -16,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 688,
-    "views": 1982,
-    "favorites": 392
+    "downloads": 894,
+    "views": 2550,
+    "favorites": 514
   },
   {
     "id": 262928,
@@ -28,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 638,
-    "views": 1950,
-    "favorites": 370
+    "downloads": 825,
+    "views": 2559,
+    "favorites": 477
   },
   {
     "id": 262623,
@@ -40,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 2673,
-    "views": 7745,
-    "favorites": 1525
+    "downloads": 2744,
+    "views": 7909,
+    "favorites": 1559
   },
   {
     "id": 262006,
@@ -52,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4518,
-    "views": 13116,
-    "favorites": 2505
+    "downloads": 4554,
+    "views": 13208,
+    "favorites": 2524
   },
   {
     "id": 261898,
@@ -64,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 5009,
-    "views": 14237,
-    "favorites": 2867
+    "downloads": 5032,
+    "views": 14314,
+    "favorites": 2877
   },
   {
     "id": 261833,
@@ -76,8 +88,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 5445,
-    "views": 15273,
-    "favorites": 2839
+    "downloads": 5479,
+    "views": 15360,
+    "favorites": 2855
   }
 ];
