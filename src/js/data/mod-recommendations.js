@@ -3,7 +3,7 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-17T23:42:16.015Z",
+  "updatedAt": "2026-12-18T02:51:03.247Z",
   "count": 6
 };
 
@@ -16,9 +16,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 135,
-    "views": 375,
-    "favorites": 57
+    "downloads": 345,
+    "views": 968,
+    "favorites": 194
   },
   {
     "id": 262928,
@@ -28,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 137,
-    "views": 411,
-    "favorites": 65
+    "downloads": 315,
+    "views": 1071,
+    "favorites": 187
   },
   {
     "id": 262623,
@@ -40,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 2521,
-    "views": 7315,
-    "favorites": 1452
+    "downloads": 2564,
+    "views": 7454,
+    "favorites": 1474
   },
   {
     "id": 262006,
@@ -52,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4444,
-    "views": 12919,
-    "favorites": 2463
+    "downloads": 4468,
+    "views": 12982,
+    "favorites": 2476
   },
   {
     "id": 261898,
@@ -64,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 4937,
-    "views": 14048,
-    "favorites": 2831
+    "downloads": 4960,
+    "views": 14093,
+    "favorites": 2845
   },
   {
     "id": 261833,
@@ -76,8 +76,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 5351,
-    "views": 15028,
-    "favorites": 2806
+    "downloads": 5384,
+    "views": 15106,
+    "favorites": 2815
   }
 ];
