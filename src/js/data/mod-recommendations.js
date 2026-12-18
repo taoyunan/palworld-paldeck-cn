@@ -3,7 +3,7 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-18T02:51:03.247Z",
+  "updatedAt": "2026-12-18T08:56:07.052Z",
   "count": 6
 };
 
@@ -16,9 +16,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 345,
-    "views": 968,
-    "favorites": 194
+    "downloads": 566,
+    "views": 1572,
+    "favorites": 308
   },
   {
     "id": 262928,
@@ -28,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 315,
-    "views": 1071,
-    "favorites": 187
+    "downloads": 484,
+    "views": 1494,
+    "favorites": 296
   },
   {
     "id": 262623,
@@ -40,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 2564,
-    "views": 7454,
-    "favorites": 1474
+    "downloads": 2617,
+    "views": 7604,
+    "favorites": 1502
   },
   {
     "id": 262006,
@@ -52,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4468,
-    "views": 12982,
-    "favorites": 2476
+    "downloads": 4498,
+    "views": 13039,
+    "favorites": 2491
   },
   {
     "id": 261898,
@@ -64,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 4960,
-    "views": 14093,
-    "favorites": 2845
+    "downloads": 4987,
+    "views": 14164,
+    "favorites": 2859
   },
   {
     "id": 261833,
@@ -76,8 +76,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 5384,
-    "views": 15106,
-    "favorites": 2815
+    "downloads": 5410,
+    "views": 15174,
+    "favorites": 2825
   }
 ];
