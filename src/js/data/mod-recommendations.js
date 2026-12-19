@@ -3,11 +3,23 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-19T14:25:04.859Z",
+  "updatedAt": "2026-12-19T18:38:33.063Z",
   "count": 7
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 263169,
+    "title": "【转载】帕鲁远距离不再淡出",
+    "description": "移除帕鲁因镜头距离过远而触发的淡出效果，覆盖据点中的、已派出的及敌对帕鲁。支持 V1.1，并已确认可用于 Steam 与 Game Pass 版本；部分帕鲁及火焰等特效仍可能因单独设置淡出距离而消失。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD43d56a0bf89ee53f1637137008011b42.png@webp",
+    "category": "角色",
+    "original": 4,
+    "createdAt": "2026-12-19T00:06:32.413Z",
+    "downloads": 56,
+    "views": 215,
+    "favorites": 43
+  },
   {
     "id": 263068,
     "title": "【转载】帕鲁解体传送带扩容至128格",
@@ -16,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T16:30:27.753Z",
-    "downloads": 427,
-    "views": 1316,
-    "favorites": 237
+    "downloads": 524,
+    "views": 1609,
+    "favorites": 283
   },
   {
     "id": 262989,
@@ -28,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 1314,
-    "views": 3754,
-    "favorites": 724
+    "downloads": 1403,
+    "views": 4083,
+    "favorites": 776
   },
   {
     "id": 262928,
@@ -40,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 1225,
-    "views": 3668,
-    "favorites": 711
+    "downloads": 1311,
+    "views": 3937,
+    "favorites": 773
   },
   {
     "id": 262623,
@@ -52,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 2869,
-    "views": 8301,
-    "favorites": 1630
+    "downloads": 2893,
+    "views": 8423,
+    "favorites": 1652
   },
   {
     "id": 262006,
@@ -64,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4618,
-    "views": 13396,
-    "favorites": 2556
+    "downloads": 4633,
+    "views": 13437,
+    "favorites": 2562
   },
   {
     "id": 261898,
@@ -76,20 +88,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 5091,
-    "views": 14464,
-    "favorites": 2911
-  },
-  {
-    "id": 261833,
-    "title": "【转载】米砂角色替换",
-    "description": "将《幻兽帕鲁》中的玩家角色替换为《蓝色星原：旅谣》的米砂。作者建议不要与其制作的其他角色替换 MOD 混用，否则模组可能无法生效，一次只安装一个角色替换 MOD。",
-    "image": "https://mod.3dmgame.com/static/upload/mod/202611/MODc30c4da253b2e084ba712885d112f688.png@webp",
-    "category": "角色",
-    "original": 4,
-    "createdAt": "2026-11-27T12:30:23.490Z",
-    "downloads": 5545,
-    "views": 15553,
-    "favorites": 2887
+    "downloads": 5107,
+    "views": 14506,
+    "favorites": 2920
   }
 ];
