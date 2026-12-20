@@ -3,11 +3,35 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-20T16:02:24.109Z",
-  "count": 7
+  "updatedAt": "2026-12-20T19:40:22.827Z",
+  "count": 8
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 263278,
+    "title": "【转载】据点范围同类掉落物自动堆叠",
+    "description": "自动合并据点范围内的同类掉落物：当新物品掉落在已有同类物品附近时，会直接加入现有堆叠，方便玩家拾取，并减少据点内生成的独立物品堆数量。仅作用于据点区域；服务器游玩时只需服务端安装。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD42abcc3658e72af801cec25e373e2852.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-20T12:31:26.412Z",
+    "downloads": 73,
+    "views": 220,
+    "favorites": 39
+  },
+  {
+    "id": 263274,
+    "title": "【转载】存档角色与服务器管理编辑器",
+    "description": "PalStudio 是《幻兽帕鲁》存档编辑与服务器管理工具，可筛选和修改帕鲁名称、技能、生命值及等级，管理物品栏、克隆帕鲁、移动帕鲁与玩家，并支持自定义构筑、服务器迁移以及 Steam 与 Xbox Game Pass 存档互转。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD74819ac02d9fbb68e2ceb42bccc07c1e.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-20T12:17:09.273Z",
+    "downloads": 64,
+    "views": 213,
+    "favorites": 39
+  },
   {
     "id": 263169,
     "title": "【转载】帕鲁远距离不再淡出",
@@ -16,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-12-19T00:06:32.413Z",
-    "downloads": 638,
-    "views": 1740,
-    "favorites": 380
+    "downloads": 747,
+    "views": 2002,
+    "favorites": 418
   },
   {
     "id": 263068,
@@ -28,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T16:30:27.753Z",
-    "downloads": 1039,
-    "views": 3081,
-    "favorites": 590
+    "downloads": 1067,
+    "views": 3163,
+    "favorites": 605
   },
   {
     "id": 262989,
@@ -40,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 1856,
-    "views": 5406,
-    "favorites": 1029
+    "downloads": 1882,
+    "views": 5469,
+    "favorites": 1045
   },
   {
     "id": 262928,
@@ -52,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 1704,
-    "views": 5112,
-    "favorites": 1034
+    "downloads": 1732,
+    "views": 5203,
+    "favorites": 1044
   },
   {
     "id": 262623,
@@ -64,9 +88,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 3047,
-    "views": 8942,
-    "favorites": 1735
+    "downloads": 3061,
+    "views": 8993,
+    "favorites": 1740
   },
   {
     "id": 262006,
@@ -76,20 +100,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4722,
-    "views": 13671,
-    "favorites": 2609
-  },
-  {
-    "id": 261898,
-    "title": "【转载】碧蓝航线加贺角色替换",
-    "description": "将《碧蓝航线》角色加贺带入《幻兽帕鲁》，让玩家能够以加贺的形象进行游戏。",
-    "image": "https://mod.3dmgame.com/static/upload/mod/202611/MODdbff95445e4de29de3bfcbefc708f8c2.png@webp",
-    "category": "角色",
-    "original": 4,
-    "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 5215,
-    "views": 14745,
-    "favorites": 2966
+    "downloads": 4734,
+    "views": 13696,
+    "favorites": 2612
   }
 ];
