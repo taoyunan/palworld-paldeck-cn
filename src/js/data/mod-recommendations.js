@@ -3,7 +3,7 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-20T00:12:44.644Z",
+  "updatedAt": "2026-12-20T05:29:17.542Z",
   "count": 7
 };
 
@@ -16,9 +16,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-12-19T00:06:32.413Z",
-    "downloads": 131,
-    "views": 427,
-    "favorites": 87
+    "downloads": 383,
+    "views": 1083,
+    "favorites": 245
   },
   {
     "id": 263068,
@@ -28,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T16:30:27.753Z",
-    "downloads": 587,
-    "views": 1759,
-    "favorites": 314
+    "downloads": 782,
+    "views": 2305,
+    "favorites": 434
   },
   {
     "id": 262989,
@@ -40,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 1443,
-    "views": 4219,
-    "favorites": 804
+    "downloads": 1647,
+    "views": 4736,
+    "favorites": 909
   },
   {
     "id": 262928,
@@ -52,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 1354,
-    "views": 4089,
-    "favorites": 804
+    "downloads": 1541,
+    "views": 4640,
+    "favorites": 928
   },
   {
     "id": 262623,
@@ -64,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 2909,
-    "views": 8459,
-    "favorites": 1659
+    "downloads": 2960,
+    "views": 8656,
+    "favorites": 1689
   },
   {
     "id": 262006,
@@ -76,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4640,
-    "views": 13458,
-    "favorites": 2565
+    "downloads": 4669,
+    "views": 13532,
+    "favorites": 2583
   },
   {
     "id": 261898,
@@ -88,8 +88,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-11-28T10:47:38.711Z",
-    "downloads": 5117,
-    "views": 14538,
-    "favorites": 2925
+    "downloads": 5157,
+    "views": 14633,
+    "favorites": 2944
   }
 ];
