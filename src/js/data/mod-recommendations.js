@@ -3,11 +3,23 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-21T07:59:01.519Z",
+  "updatedAt": "2026-12-21T17:29:50.158Z",
   "count": 8
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 263351,
+    "title": "【转载】可建造迷你快速传送神像",
+    "description": "允许玩家在任意地点解锁并建造迷你快速传送神像。该建筑可在角色等级 1 时通过古代科技树解锁；用于服务器时，传送点会向服务器内所有玩家开放，但客户端和服务器均须安装本 MOD。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD156e368c18d842b4fa8764721e315f39.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-21T06:02:27.216Z",
+    "downloads": 1,
+    "views": 12,
+    "favorites": 0
+  },
   {
     "id": 263278,
     "title": "【转载】据点范围同类掉落物自动堆叠",
@@ -16,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-20T12:31:26.412Z",
-    "downloads": 496,
-    "views": 1385,
-    "favorites": 278
+    "downloads": 813,
+    "views": 2259,
+    "favorites": 455
   },
   {
     "id": 263274,
@@ -28,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-20T12:17:09.273Z",
-    "downloads": 434,
-    "views": 1341,
-    "favorites": 285
+    "downloads": 732,
+    "views": 2263,
+    "favorites": 460
   },
   {
     "id": 263169,
@@ -40,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-12-19T00:06:32.413Z",
-    "downloads": 1027,
-    "views": 2864,
-    "favorites": 596
+    "downloads": 1256,
+    "views": 3542,
+    "favorites": 737
   },
   {
     "id": 263068,
@@ -52,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T16:30:27.753Z",
-    "downloads": 1231,
-    "views": 3623,
-    "favorites": 698
+    "downloads": 1389,
+    "views": 4028,
+    "favorites": 776
   },
   {
     "id": 262989,
@@ -64,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 2030,
-    "views": 5917,
-    "favorites": 1132
+    "downloads": 2165,
+    "views": 6317,
+    "favorites": 1216
   },
   {
     "id": 262928,
@@ -76,9 +88,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 1912,
-    "views": 5610,
-    "favorites": 1127
+    "downloads": 2062,
+    "views": 5980,
+    "favorites": 1199
   },
   {
     "id": 262623,
@@ -88,20 +100,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 3156,
-    "views": 9262,
-    "favorites": 1794
-  },
-  {
-    "id": 262006,
-    "title": "【转载】凯丝贝尔角色替换",
-    "description": "将《幻兽帕鲁》的玩家角色替换为《蓝色星原：旅谣》角色。Nexus 标题标注为凯丝贝尔，但作者正文写作米莎，两处角色名称并不一致。作者要求不要与其其他角色 MOD 混用，每次只安装一个，否则可能无法生效。",
-    "image": "https://mod.3dmgame.com/static/upload/mod/202611/MOD675aa610e4b3953202b3ba7178f2cdeb.png@webp",
-    "category": "角色",
-    "original": 4,
-    "createdAt": "2026-11-29T11:30:39.172Z",
-    "downloads": 4786,
-    "views": 13828,
-    "favorites": 2631
+    "downloads": 3243,
+    "views": 9517,
+    "favorites": 1843
   }
 ];
