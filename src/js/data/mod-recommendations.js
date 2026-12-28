@@ -3,7 +3,7 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-28T10:29:40.153Z",
+  "updatedAt": "2026-12-28T20:59:03.447Z",
   "count": 8
 };
 
@@ -16,9 +16,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-21T06:02:27.216Z",
-    "downloads": 2992,
-    "views": 8444,
-    "favorites": 1756
+    "downloads": 3083,
+    "views": 8674,
+    "favorites": 1805
   },
   {
     "id": 263278,
@@ -28,9 +28,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-20T12:31:26.412Z",
-    "downloads": 3420,
-    "views": 9549,
-    "favorites": 1897
+    "downloads": 3503,
+    "views": 9807,
+    "favorites": 1948
   },
   {
     "id": 263274,
@@ -40,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-20T12:17:09.273Z",
-    "downloads": 3277,
-    "views": 9542,
-    "favorites": 1939
+    "downloads": 3345,
+    "views": 9747,
+    "favorites": 1980
   },
   {
     "id": 263169,
@@ -52,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-12-19T00:06:32.413Z",
-    "downloads": 3233,
-    "views": 9116,
-    "favorites": 1837
+    "downloads": 3320,
+    "views": 9349,
+    "favorites": 1882
   },
   {
     "id": 263068,
@@ -64,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T16:30:27.753Z",
-    "downloads": 3223,
-    "views": 8957,
-    "favorites": 1704
+    "downloads": 3295,
+    "views": 9197,
+    "favorites": 1747
   },
   {
     "id": 262989,
@@ -76,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 3888,
-    "views": 11272,
-    "favorites": 2106
+    "downloads": 3961,
+    "views": 11505,
+    "favorites": 2140
   },
   {
     "id": 262928,
@@ -88,9 +88,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 3697,
-    "views": 10662,
-    "favorites": 2134
+    "downloads": 3768,
+    "views": 10897,
+    "favorites": 2181
   },
   {
     "id": 262623,
@@ -100,8 +100,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 4320,
-    "views": 12455,
-    "favorites": 2371
+    "downloads": 4360,
+    "views": 12586,
+    "favorites": 2392
   }
 ];
