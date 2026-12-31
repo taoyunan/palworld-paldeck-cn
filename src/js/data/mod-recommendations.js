@@ -3,11 +3,35 @@ export const MOD_RECOMMENDATION_META = {
   "sourceUrl": "https://mod.3dmgame.com/Palworld",
   "sourceName": "3DM MOD站",
   "cutoff": "2026-07-10T16:00:00.000Z",
-  "updatedAt": "2026-12-31T01:26:33.226Z",
-  "count": 8
+  "updatedAt": "2026-12-31T08:08:49.305Z",
+  "count": 10
 };
 
 export const MOD_RECOMMENDATIONS = [
+  {
+    "id": 263772,
+    "title": "【转载】同公会据点资源互通",
+    "description": "让同一公会的各据点共享制作材料：游戏可调用其他据点普通储物箱和饲料箱中的资源，并从材料所在的原容器实际扣除。需要兼容《幻兽帕鲁》的 UE4SS，仅面向 Windows Steam 版；多人游戏和专用服务器尚未测试。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD61c29cc0b659b79775b2a690a5a509b6.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-27T14:22:51.916Z",
+    "downloads": 107,
+    "views": 305,
+    "favorites": 64
+  },
+  {
+    "id": 263659,
+    "title": "【转载】帕鲁与物品自定义生成菜单",
+    "description": "可在生成前自定义帕鲁的属性、IV、能力和被动技能，也可直接获得帕鲁、生成 NPC 或取得游戏中的任意物品。多人模式需要主机与客户端均安装本 MOD，并具备管理员权限或由主机授权；无需 UE4SS。",
+    "image": "https://mod.3dmgame.com/static/upload/mod/202612/MOD754f31c8ad8e5cf436c1ce31fde6f133.png@webp",
+    "category": "功能插件",
+    "original": 4,
+    "createdAt": "2026-12-26T11:07:57.584Z",
+    "downloads": 120,
+    "views": 319,
+    "favorites": 78
+  },
   {
     "id": 263351,
     "title": "【转载】可建造迷你快速传送神像",
@@ -16,9 +40,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-21T06:02:27.216Z",
-    "downloads": 3458,
-    "views": 9870,
-    "favorites": 2005
+    "downloads": 3558,
+    "views": 10123,
+    "favorites": 2050
   },
   {
     "id": 263278,
@@ -28,9 +52,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-20T12:31:26.412Z",
-    "downloads": 3853,
-    "views": 10921,
-    "favorites": 2137
+    "downloads": 3953,
+    "views": 11178,
+    "favorites": 2187
   },
   {
     "id": 263274,
@@ -40,9 +64,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-20T12:17:09.273Z",
-    "downloads": 3705,
-    "views": 10883,
-    "favorites": 2175
+    "downloads": 3811,
+    "views": 11169,
+    "favorites": 2225
   },
   {
     "id": 263169,
@@ -52,9 +76,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "角色",
     "original": 4,
     "createdAt": "2026-12-19T00:06:32.413Z",
-    "downloads": 3677,
-    "views": 10439,
-    "favorites": 2088
+    "downloads": 3760,
+    "views": 10745,
+    "favorites": 2131
   },
   {
     "id": 263068,
@@ -64,9 +88,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T16:30:27.753Z",
-    "downloads": 3691,
-    "views": 10231,
-    "favorites": 1930
+    "downloads": 3784,
+    "views": 10488,
+    "favorites": 1979
   },
   {
     "id": 262989,
@@ -76,9 +100,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T09:44:44.769Z",
-    "downloads": 4353,
-    "views": 12616,
-    "favorites": 2313
+    "downloads": 4443,
+    "views": 12883,
+    "favorites": 2366
   },
   {
     "id": 262928,
@@ -88,9 +112,9 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-17T05:15:26.004Z",
-    "downloads": 4160,
-    "views": 11950,
-    "favorites": 2397
+    "downloads": 4253,
+    "views": 12216,
+    "favorites": 2443
   },
   {
     "id": 262623,
@@ -100,8 +124,8 @@ export const MOD_RECOMMENDATIONS = [
     "category": "功能插件",
     "original": 4,
     "createdAt": "2026-12-10T17:05:58.948Z",
-    "downloads": 4573,
-    "views": 13146,
-    "favorites": 2481
+    "downloads": 4631,
+    "views": 13283,
+    "favorites": 2506
   }
 ];
